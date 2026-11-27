@@ -1,4 +1,4 @@
-# Three-Tier-Kubernetes-Application.
+# Three-Tier-Kubernetes-Application..
 
 
 ## Project Overview
