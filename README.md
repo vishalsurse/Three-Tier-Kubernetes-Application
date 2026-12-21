@@ -1,7 +1,7 @@
 # Three-Tier-Kubernetes-Application
 
 
-## Project Overview
+## Project Overview.
 
 This project demonstrates deployment of a **Three-Tier Application** on Kubernetes using **Minikube**.
 
